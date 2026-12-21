@@ -1,2 +1,0 @@
-# Carinasapp
-Lernapp
